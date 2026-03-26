@@ -1,0 +1,4 @@
+mobile/node_modules/ 
+**/__pycache__/ 
+telegram-bot/bot/__pycache__/ 
+*.log 
